@@ -34,3 +34,26 @@
 .language-table tbody tr:nth-child(even) {
     background-color: #e7ecf5;
 }
+#experience {
+    margin-top: 2rem;
+}
+
+.experience-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.experience-role {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.experience-org,
+.experience-period {
+    color: #555;
+    margin: 0.1rem 0;
+}
+
+.experience-desc {
+    margin-top: 0.5rem;
+}

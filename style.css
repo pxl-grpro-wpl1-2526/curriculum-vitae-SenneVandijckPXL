@@ -1,3 +1,42 @@
+root {
+    --color-primary: #123456;
+    --color-accent: #f4a261;
+    --color-bg: #f9fafb;
+    --color-text: #222222;
+
+    --font-heading: "Roboto", Arial, sans-serif;
+    --font-body: "Open Sans", Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+}
+
+/* links en knoppen */
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
 .profile-photo {
     width: 180px;
     height: 180px;
@@ -59,4 +98,45 @@
 }
 html {
     scroll-behavior: smooth;
+}
+.site-footer {
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+    background-color: #123456;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+}
+
+.footer-center {
+    text-align: center;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.back-to-top-link {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: #ffffff;
+    color: #123456;
+    cursor: pointer;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-to-top-link:hover {
+    background-color: #123456;
+    transform: translateY(-2px);
 }

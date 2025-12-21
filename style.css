@@ -4,8 +4,6 @@ root {
     --color-bg: #f9fafb;
     --color-text: #222222;
 
-    --font-heading: "Roboto", Arial, sans-serif;
-    --font-body: "Open Sans", Arial, sans-serif;
 }
 
 * {
@@ -25,7 +23,15 @@ h1, h2, h3 {
     color: var(--color-primary);
     margin-bottom: 0.5rem;
 }
+section {
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+    padding: 0 1rem;
+}
 
+section p {
+    margin: 0.25rem 0 0.75rem 0;
+}
 header {
     text-align: center;
     padding: 3rem 1rem;
@@ -89,6 +95,17 @@ a:hover {
 .language-table tbody tr:nth-child(even) {
     background-color: #e7ecf5;
 }
+.language-list-mobile {
+     display: none;
+ }
+
+.language-card {
+    background-color: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 0.75rem;
+}
 #experience {
     margin-top: 2rem;
 }
@@ -111,6 +128,94 @@ a:hover {
 
 .experience-desc {
     margin-top: 0.5rem;
+}
+#hobbies {
+     max-width: 900px;
+     margin: 2rem auto;
+     padding: 1rem;
+ }
+
+.hobby-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.hobby-list li {
+    background: #ffffff;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hobby-list li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+/* -------------------- */
+/* Projecten */
+/* -------------------- */
+
+#projects {
+    margin-top: 3rem;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    background: var(--color-bg);
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+    box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}
+
+.project-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--color-accent);
+    transform: translateY(-6px);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: var(--color-primary);
+    text-shadow: var(--color-accent);
+}
+
+.project-tech {
+    color: var(--color-accent);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-desc {
+    margin-bottom: 1rem;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: grey;
+    color: #000;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    box-shadow: var(--color-accent);
+    transform: translateY(-3px);
 }
 html {
     scroll-behavior: smooth;
@@ -153,54 +258,9 @@ html {
     background-color: #123456;
     transform: translateY(-2px);
 }
-#hobbies {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 1rem;
-}
 
-.hobby-list {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1rem;
-}
 
-.hobby-list li {
-    background: #ffffff;
-    padding: 1rem 1.2rem;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    font-weight: 600;
-    text-align: center;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
 
-.hobby-list li:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
-}
-section {
-    max-width: 900px;
-    margin: 0 auto 2rem auto;
-    padding: 0 1rem;
-}
-
-section p {
-    margin: 0.25rem 0 0.75rem 0;
-}
-.language-list-mobile {
-    display: none;
-}
-
-.language-card {
-    background-color: #ffffff;
-    padding: 0.75rem 1rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-    margin-bottom: 0.75rem;
-}
 @media (min-width: 992px) {
     .language-table {
         display: table;
@@ -212,7 +272,7 @@ section p {
 }
 
 /* Optioneel: tablet 576px – 992px */
-@media (min-width: 576px) and (max-width: 991.98px) {
+@media (min-width: 576px) and (max-width: 992px) {
     .language-table {
         display: table;
     }

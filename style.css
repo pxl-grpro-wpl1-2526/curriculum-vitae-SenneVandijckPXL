@@ -201,3 +201,23 @@ section p {
     box-shadow: 0 2px 4px rgba(0,0,0,0.05);
     margin-bottom: 0.75rem;
 }
+@media (min-width: 992px) {
+    .language-table {
+        display: table;
+    }
+
+    .language-list-mobile {
+        display: none;
+    }
+}
+
+/* Optioneel: tablet 576px – 992px */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .language-table {
+        display: table;
+    }
+
+    .language-list-mobile {
+        display: none;
+    }
+}
